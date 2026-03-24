@@ -16,19 +16,55 @@
 
 ## 🚀 快速开始
 
-### 安装依赖
+### 方式一：使用 Skill 安装（推荐）
 
-```bash
-npm install
-```
+**适用于 OpenClaw/Claude Code 用户**
 
-### 构建项目
+1. 下载 `feedpulse.skill` 文件
+2. 安装 skill：
+   ```bash
+   # 将 skill 文件放到你的 skills 目录
+   mv feedpulse.skill ~/.openclaw/skills/
+   
+   # 或者使用 ClawHub 安装（如果已发布）
+   clawhub install feedpulse
+   ```
 
-```bash
-npm run build
-```
+3. 运行安装脚本：
+   ```bash
+   # Skill 会自动提供安装脚本
+   ~/.openclaw/skills/feedpulse/scripts/install.sh
+   ```
 
-### 在 Claude Code 中配置
+4. 重启 Claude Code
+
+**优点**：
+- ✅ 自动配置
+- ✅ 包含完整文档
+- ✅ 一键安装/卸载
+- ✅ 集成测试脚本
+
+### 方式二：手动安装
+
+**适用于所有 MCP 客户端**
+
+1. 克隆仓库：
+   ```bash
+   git clone https://github.com/tsonglew/feedpulse.git
+   cd feedpulse
+   ```
+
+2. 安装依赖：
+   ```bash
+   npm install
+   ```
+
+3. 构建项目：
+   ```bash
+   npm run build
+   ```
+
+4. 在 Claude Code 中配置
 
 编辑 Claude Code 配置文件 `~/.claude/config.json`，添加：
 
